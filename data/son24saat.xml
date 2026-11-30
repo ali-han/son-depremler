@@ -1,42 +1,7 @@
 <?xml version="1.0" encoding="ISO-8859-1" ?>
 <eqlist>
-	<earhquake	name="2026.11.29 06:10:01"	lokasyon="YENIDAMLAR-KALE (MALATYA)                         "	lat="38.3910"	lng="38.8770"	mag="1.4" Depth="7.5" />
-	<earhquake	name="2026.11.29 06:17:27"	lokasyon="BAGDAMLARI-MILAS (MUGLA)                          "	lat="37.1238"	lng="27.8673"	mag="1.5" Depth="8.1" />
-	<earhquake	name="2026.11.29 06:23:14"	lokasyon="YESILDERE-SIMAV (KUTAHYA)                         "	lat="39.2852"	lng="28.9663"	mag="1.1" Depth="17.5" />
-	<earhquake	name="2026.11.29 07:28:33"	lokasyon="SEHITTEPE-OZALP (VAN)                             "	lat="38.7185"	lng="43.9995"	mag="1.6" Depth="5.0" />
-	<earhquake	name="2026.11.29 07:59:30"	lokasyon="CETIBELI-MARMARIS (MUGLA)                         "	lat="37.0140"	lng="28.2817"	mag="1.3" Depth="5.0" />
-	<earhquake	name="2026.11.29 08:25:46"	lokasyon="YOLBASI-BIGADIC (BALIKESIR)                       "	lat="39.4910"	lng="28.2208"	mag="2.1" Depth="8.1" />
-	<earhquake	name="2026.11.29 08:28:11"	lokasyon="MUGLA (MUGLA)                                     "	lat="37.2263"	lng="28.4132"	mag="1.7" Depth="2.4" />
-	<earhquake	name="2026.11.29 08:39:57"	lokasyon="YARAS-(MUGLA)                                     "	lat="37.1680"	lng="28.4747"	mag="0.9" Depth="28.1" />
-	<earhquake	name="2026.11.29 08:45:07"	lokasyon="EGE DENIZI                                        "	lat="36.2357"	lng="25.5713"	mag="0.9" Depth="2.1" />
-	<earhquake	name="2026.11.29 09:03:00"	lokasyon="EGE DENIZI                                        "	lat="35.8823"	lng="24.8247"	mag="2.2" Depth="5.0" />
-	<earhquake	name="2026.11.29 09:18:20"	lokasyon="CANDARLI KORFEZI (EGE DENIZI)                     "	lat="38.8440"	lng="26.7857"	mag="1.6" Depth="4.0" />
-	<earhquake	name="2026.11.29 09:23:15"	lokasyon="GIRIT ADASI (AKDENIZ)                             "	lat="35.3978"	lng="26.6040"	mag="1.2" Depth="12.5" />
-	<earhquake	name="2026.11.29 09:36:11"	lokasyon="KILILI-TURKOGLU (KAHRAMANMARAS)                   "	lat="37.3993"	lng="36.8717"	mag="1.2" Depth="2.6" />
-	<earhquake	name="2026.11.29 09:49:27"	lokasyon="GIRIT ADASI ACIKLARI (AKDENIZ)                    "	lat="34.3270"	lng="25.6192"	mag="3.8" Depth="17.9" />
-	<earhquake	name="2026.11.29 09:56:52"	lokasyon="TENKERLI-FEKE (ADANA)                             "	lat="37.7845"	lng="35.9475"	mag="1.6" Depth="3.9" />
-	<earhquake	name="2026.11.29 10:13:49"	lokasyon="DOGUCAK-YAYLADERE (BINGOL)                        "	lat="39.1480"	lng="40.0668"	mag="2.5" Depth="5.9" />
-	<earhquake	name="2026.11.29 10:18:56"	lokasyon="GIRIT ADASI (AKDENIZ)                             "	lat="35.5368"	lng="22.7457"	mag="3.0" Depth="26.7" />
-	<earhquake	name="2026.11.29 10:36:08"	lokasyon="EGRISOGUT-PINARBASI (KAYSERI)                     "	lat="38.6503"	lng="36.4198"	mag="1.5" Depth="8.4" />
-	<earhquake	name="2026.11.29 10:43:56"	lokasyon="BAGDAMLARI-MILAS (MUGLA)                          "	lat="37.1465"	lng="27.8830"	mag="1.4" Depth="0.0" />
-	<earhquake	name="2026.11.29 11:02:53"	lokasyon="DOGUCAK-YAYLADERE (BINGOL)                        "	lat="39.1677"	lng="40.0915"	mag="1.9" Depth="10.1" />
-	<earhquake	name="2026.11.29 11:06:40"	lokasyon="OSMANAGAKOY-KOVANCILAR (ELAZIG)                   "	lat="38.7010"	lng="39.5413"	mag="1.9" Depth="3.2" />
-	<earhquake	name="2026.11.29 11:15:06"	lokasyon="EGE DENIZI                                        "	lat="37.4623"	lng="26.9067"	mag="2.0" Depth="8.0" />
-	<earhquake	name="2026.11.29 11:27:35"	lokasyon="SEKKOY-MILAS (MUGLA)                              "	lat="37.1348"	lng="27.9037"	mag="1.3" Depth="0.0" />
-	<earhquake	name="2026.11.29 11:38:04"	lokasyon="KARAOMER-GOKSUN (KAHRAMANMARAS)                   "	lat="38.1023"	lng="36.6690"	mag="2.1" Depth="5.8" />
-	<earhquake	name="2026.11.29 12:09:49"	lokasyon="SINDIRGI (BALIKESIR)                              "	lat="39.2508"	lng="28.1785"	mag="1.6" Depth="6.0" />
-	<earhquake	name="2026.11.29 12:17:01"	lokasyon="KARACAAGAC-MILAS (MUGLA)                          "	lat="37.1543"	lng="27.8958"	mag="1.7" Depth="0.0" />
-	<earhquake	name="2026.11.29 12:17:54"	lokasyon="EGE DENIZI                                        "	lat="35.9060"	lng="26.9752"	mag="1.8" Depth="12.1" />
-	<earhquake	name="2026.11.29 13:15:14"	lokasyon="KANDILLI-ASKALE (ERZURUM)                         "	lat="39.9110"	lng="40.8253"	mag="2.0" Depth="8.6" />
-	<earhquake	name="2026.11.29 13:36:16"	lokasyon="BICIR-KULUNCAK (MALATYA)                          "	lat="38.8875"	lng="37.5658"	mag="1.8" Depth="5.4" />
-	<earhquake	name="2026.11.29 13:43:06"	lokasyon="ORTAKOY-AKCADAG (MALATYA)                         "	lat="38.3202"	lng="37.7913"	mag="1.5" Depth="11.9" />
-	<earhquake	name="2026.11.29 14:16:56"	lokasyon="GEMICI-BASKIL (ELAZIG)                            "	lat="38.5012"	lng="38.6018"	mag="1.3" Depth="20.3" />
-	<earhquake	name="2026.11.29 14:27:15"	lokasyon="YUNANISTAN                                        "	lat="40.9012"	lng="24.8190"	mag="1.7" Depth="19.7" />
-	<earhquake	name="2026.11.29 15:09:42"	lokasyon="HAMIDIYE-BOLVADIN (AFYONKARAHISAR)                "	lat="38.6733"	lng="30.8478"	mag="2.5" Depth="5.5" />
-	<earhquake	name="2026.11.29 15:23:31"	lokasyon="TURKIYE-GURCISTAN SINIR BOLGESI                   "	lat="41.5842"	lng="41.7738"	mag="1.9" Depth="5.4" />
-	<earhquake	name="2026.11.29 15:50:22"	lokasyon="BAGDAMLARI-MILAS (MUGLA)                          "	lat="37.1397"	lng="27.8857"	mag="1.3" Depth="4.9" />
-	<earhquake	name="2026.11.29 15:52:07"	lokasyon="KARACAAGAC-MILAS (MUGLA)                          "	lat="37.1513"	lng="27.8985"	mag="1.5" Depth="12.2" />
 	<earhquake	name="2026.11.29 16:15:08"	lokasyon="YUNANISTAN                                        "	lat="37.4915"	lng="23.4025"	mag="2.2" Depth="7.8" />
+	<earhquake	name="2026.11.29 16:15:44"	lokasyon="DUZAGAC-KOZAN (ADANA)                             "	lat="37.5733"	lng="35.8217"	mag="1.1" Depth="16.5" />
 	<earhquake	name="2026.11.29 17:22:34"	lokasyon="BUDAKLAR-CAT (ERZURUM)                            "	lat="39.6115"	lng="41.1170"	mag="1.7" Depth="20.8" />
 	<earhquake	name="2026.11.29 17:32:39"	lokasyon="ULUKOY-(MALATYA)                                  "	lat="38.1812"	lng="38.5203"	mag="0.9" Depth="23.7" />
 	<earhquake	name="2026.11.29 17:35:22"	lokasyon="DURULOVA-AKCADAG (MALATYA)                        "	lat="38.3622"	lng="37.7910"	mag="1.3" Depth="9.4" />
@@ -70,4 +35,23 @@
 	<earhquake	name="2026.11.30 04:29:10"	lokasyon="MAMURE-(DUZCE)                                    "	lat="40.8422"	lng="31.1073"	mag="2.2" Depth="5.0" />
 	<earhquake	name="2026.11.30 04:36:18"	lokasyon="KARACAKAS-SOMA (MANISA)                           "	lat="39.1948"	lng="27.8033"	mag="2.3" Depth="7.7" />
 	<earhquake	name="2026.11.30 04:54:44"	lokasyon="KOSKKOY-YAKUTIYE (ERZURUM)                        "	lat="40.1060"	lng="41.4530"	mag="1.2" Depth="12.0" />
+	<earhquake	name="2026.11.30 05:13:07"	lokasyon="YILMAZ-ILIC (ERZINCAN)                            "	lat="39.6418"	lng="38.3780"	mag="1.6" Depth="5.2" />
+	<earhquake	name="2026.11.30 05:42:23"	lokasyon="YUKARI KUYUCAK-ORTAKOY (CORUM)                    "	lat="40.2093"	lng="35.2063"	mag="1.8" Depth="4.5" />
+	<earhquake	name="2026.11.30 06:18:40"	lokasyon="ISALI-CEYHAN (ADANA)                              "	lat="36.9148"	lng="35.6910"	mag="1.2" Depth="18.6" />
+	<earhquake	name="2026.11.30 06:21:42"	lokasyon="KUCUKGECIT-ASKALE (ERZURUM)                       "	lat="39.9302"	lng="40.7762"	mag="1.8" Depth="16.6" />
+	<earhquake	name="2026.11.30 06:29:47"	lokasyon="GOKOVA KORFEZI (EGE DENIZI)                       "	lat="36.9488"	lng="27.8530"	mag="1.5" Depth="5.0" />
+	<earhquake	name="2026.11.30 08:58:41"	lokasyon="AGACLI-GURUN (SIVAS)                              "	lat="38.7433"	lng="37.4413"	mag="1.7" Depth="25.9" />
+	<earhquake	name="2026.11.30 09:04:48"	lokasyon="YENIKOY-(DENIZLI)                                 "	lat="37.8927"	lng="29.1220"	mag="1.5" Depth="17.4" />
+	<earhquake	name="2026.11.30 09:25:55"	lokasyon="AKARCA-KOZAN (ADANA)                              "	lat="37.5455"	lng="35.6517"	mag="2.8" Depth="7.7" />
+	<earhquake	name="2026.11.30 09:26:14"	lokasyon="KURUCAOVA-(KAHRAMANMARAS)                         "	lat="37.9168"	lng="36.5522"	mag="2.1" Depth="13.4" />
+	<earhquake	name="2026.11.30 09:38:20"	lokasyon="ENIZCAKIRI-KOZAN (ADANA)                          "	lat="37.5293"	lng="35.5737"	mag="1.8" Depth="5.0" />
+	<earhquake	name="2026.11.30 10:27:13"	lokasyon="PALANDOKEN (ERZURUM)                              "	lat="39.8875"	lng="41.3355"	mag="1.2" Depth="5.0" />
+	<earhquake	name="2026.11.30 10:32:52"	lokasyon="HUDUTKOY-DOGANSEHIR (MALATYA)                     "	lat="38.0265"	lng="37.8518"	mag="1.3" Depth="13.6" />
+	<earhquake	name="2026.11.30 11:50:25"	lokasyon="USAKPINARI-SILIFKE (MERSIN)                       "	lat="36.3063"	lng="33.6563"	mag="1.2" Depth="0.0" />
+	<earhquake	name="2026.11.30 11:56:18"	lokasyon="GANISEYH-AKKISLA (KAYSERI)                        "	lat="38.9685"	lng="36.2515"	mag="1.9" Depth="5.0" />
+	<earhquake	name="2026.11.30 12:08:00"	lokasyon="KARABUCAK-KOZAN (ADANA)                           "	lat="37.6125"	lng="35.8968"	mag="1.3" Depth="5.2" />
+	<earhquake	name="2026.11.30 13:57:36"	lokasyon="IRIAGAC-YAZIHAN (MALATYA)                         "	lat="38.5772"	lng="37.9887"	mag="1.2" Depth="8.8" />
+	<earhquake	name="2026.11.30 14:34:18"	lokasyon="KALEMKOY-KINIK (IZMIR)                            "	lat="39.0642"	lng="27.5110"	mag="1.5" Depth="19.0" />
+	<earhquake	name="2026.11.30 14:43:52"	lokasyon="DENIS-SOMA (MANISA)                               "	lat="39.2105"	lng="27.6980"	mag="2.0" Depth="7.3" />
+	<earhquake	name="2026.11.30 14:45:11"	lokasyon="AKDAM-KOZAN (ADANA)                               "	lat="37.5563"	lng="35.6088"	mag="2.0" Depth="5.7" />
 </eqlist>
