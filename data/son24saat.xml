@@ -1,18 +1,5 @@
 <?xml version="1.0" encoding="ISO-8859-1" ?>
 <eqlist>
-	<earhquake	name="2026.12.25 04:03:53"	lokasyon="YEMLIK-KOPRUKOY (ERZURUM)                         "	lat="39.8140"	lng="41.7918"	mag="1.4" Depth="15.5" />
-	<earhquake	name="2026.12.25 04:12:57"	lokasyon="AKYARLAR-BODRUM (MUGLA)                           "	lat="36.9353"	lng="27.2925"	mag="1.4" Depth="9.1" />
-	<earhquake	name="2026.12.25 04:37:39"	lokasyon="KOCASABAN-MURADIYE (VAN)                          "	lat="38.9020"	lng="43.6977"	mag="1.5" Depth="9.5" />
-	<earhquake	name="2026.12.25 04:49:31"	lokasyon="GURCISTAN                                         "	lat="42.9083"	lng="42.8917"	mag="1.9" Depth="5.0" />
-	<earhquake	name="2026.12.25 05:11:46"	lokasyon="ALKASNAK-MURADIYE (VAN)                           "	lat="39.0233"	lng="43.6667"	mag="2.0" Depth="9.7" />
-	<earhquake	name="2026.12.25 05:19:27"	lokasyon="DURUKKAS-MURADIYE (VAN)                           "	lat="38.9478"	lng="43.6818"	mag="2.2" Depth="3.0" />
-	<earhquake	name="2026.12.25 05:24:27"	lokasyon="NILUFER (BURSA)                                   "	lat="40.2283"	lng="29.0028"	mag="1.3" Depth="15.0" />
-	<earhquake	name="2026.12.25 05:49:19"	lokasyon="YOLINDI-BIGA (CANAKKALE)                          "	lat="40.1215"	lng="27.3637"	mag="1.1" Depth="4.9" />
-	<earhquake	name="2026.12.25 06:44:00"	lokasyon="KULAK-SUHUT (AFYONKARAHISAR)                      "	lat="38.3643"	lng="30.6060"	mag="2.1" Depth="9.6" />
-	<earhquake	name="2026.12.25 06:49:43"	lokasyon="GULTEPE-MURADIYE (VAN)                            "	lat="38.8798"	lng="43.8482"	mag="2.4" Depth="8.0" />
-	<earhquake	name="2026.12.25 07:39:38"	lokasyon="BEREKETLI-(BALIKESIR)                             "	lat="39.4307"	lng="27.8773"	mag="1.9" Depth="1.7" />
-	<earhquake	name="2026.12.25 08:09:14"	lokasyon="GIRIT ADASI ACIKLARI (AKDENIZ)                    "	lat="34.5265"	lng="25.6023"	mag="3.0" Depth="79.0" />
-	<earhquake	name="2026.12.25 08:45:28"	lokasyon="AKDENIZ                                           "	lat="35.8967"	lng="30.0890"	mag="2.1" Depth="20.2" />
 	<earhquake	name="2026.12.25 09:01:36"	lokasyon="CAKMAK-MURADIYE (VAN)                             "	lat="38.8065"	lng="43.7995"	mag="1.2" Depth="6.1" />
 	<earhquake	name="2026.12.25 09:20:53"	lokasyon="TASKALE-SINCIK (ADIYAMAN)                         "	lat="38.0470"	lng="38.7392"	mag="1.7" Depth="21.1" />
 	<earhquake	name="2026.12.25 09:26:21"	lokasyon="ILISULUK-KULUNCAK (MALATYA)                       "	lat="38.7963"	lng="37.5660"	mag="1.2" Depth="5.9" />
@@ -89,4 +76,24 @@
 	<earhquake	name="2026.12.26 02:46:08"	lokasyon="GIRIT ADASI ACIKLARI (AKDENIZ)                    "	lat="34.5820"	lng="25.6420"	mag="2.3" Depth="28.7" />
 	<earhquake	name="2026.12.26 02:51:24"	lokasyon="ACIKYOL-MURADIYE (VAN)                            "	lat="38.9853"	lng="43.6935"	mag="1.7" Depth="5.0" />
 	<earhquake	name="2026.12.26 02:54:33"	lokasyon="AKGUMUS-ANDIRIN (KAHRAMANMARAS)                   "	lat="37.7497"	lng="36.5975"	mag="1.1" Depth="4.1" />
+	<earhquake	name="2026.12.26 03:10:56"	lokasyon="BALAKLI-MURADIYE (VAN)                            "	lat="38.9592"	lng="43.7183"	mag="1.6" Depth="4.5" />
+	<earhquake	name="2026.12.26 03:27:12"	lokasyon="KATRANDAGI-EMET (KUTAHYA)                         "	lat="39.2413"	lng="29.0345"	mag="1.1" Depth="12.7" />
+	<earhquake	name="2026.12.26 04:04:59"	lokasyon="YUKARIBURANDERE-PINARBASI (KAYSERI)               "	lat="38.7748"	lng="36.5585"	mag="1.5" Depth="3.8" />
+	<earhquake	name="2026.12.26 04:05:31"	lokasyon="BALAKLI-MURADIYE (VAN)                            "	lat="38.9713"	lng="43.7308"	mag="2.1" Depth="7.4" />
+	<earhquake	name="2026.12.26 04:10:13"	lokasyon="PASALI-PINARBASI (KAYSERI)                        "	lat="38.6025"	lng="36.2223"	mag="1.2" Depth="8.1" />
+	<earhquake	name="2026.12.26 04:41:30"	lokasyon="KATRANDAGI-EMET (KUTAHYA)                         "	lat="39.2500"	lng="29.0208"	mag="1.3" Depth="4.8" />
+	<earhquake	name="2026.12.26 04:48:25"	lokasyon="CAVUSLAR-GULNAR (MERSIN)                          "	lat="36.2677"	lng="33.5505"	mag="1.4" Depth="5.3" />
+	<earhquake	name="2026.12.26 05:10:58"	lokasyon="ERDEK KORFEZI (MARMARA DENIZI)                    "	lat="40.4105"	lng="27.5210"	mag="0.9" Depth="5.0" />
+	<earhquake	name="2026.12.26 05:12:33"	lokasyon="ACIKYOL-MURADIYE (VAN)                            "	lat="38.9775"	lng="43.6988"	mag="2.1" Depth="5.0" />
+	<earhquake	name="2026.12.26 05:18:20"	lokasyon="YAGCIHUSEYIN-KIZILCAHAMAM (ANKARA)                "	lat="40.6527"	lng="32.7607"	mag="1.7" Depth="5.4" />
+	<earhquake	name="2026.12.26 05:21:41"	lokasyon="KOSK KOYU-MURADIYE (VAN)                          "	lat="38.9213"	lng="43.7165"	mag="1.9" Depth="5.1" />
+	<earhquake	name="2026.12.26 05:33:08"	lokasyon="ALICERI-AKCADAG (MALATYA)                         "	lat="38.4737"	lng="37.9687"	mag="1.5" Depth="8.0" />
+	<earhquake	name="2026.12.26 05:33:22"	lokasyon="BAGDAMLARI-MILAS (MUGLA)                          "	lat="37.1490"	lng="27.8845"	mag="1.3" Depth="14.9" />
+	<earhquake	name="2026.12.26 05:38:26"	lokasyon="KALEKOY-GOKCEADA (CANAKKALE)                      "	lat="40.3570"	lng="25.7878"	mag="2.9" Depth="11.8" />
+	<earhquake	name="2026.12.26 05:39:59"	lokasyon="KOSK KOYU-MURADIYE (VAN)                          "	lat="38.9247"	lng="43.7005"	mag="2.2" Depth="7.5" />
+	<earhquake	name="2026.12.26 05:44:26"	lokasyon="KARACAKAS-SOMA (MANISA)                           "	lat="39.2098"	lng="27.8042"	mag="2.3" Depth="8.5" />
+	<earhquake	name="2026.12.26 06:17:04"	lokasyon="AKDENIZ                                           "	lat="35.9293"	lng="28.0227"	mag="2.3" Depth="2.3" />
+	<earhquake	name="2026.12.26 06:23:32"	lokasyon="EGE DENIZI                                        "	lat="36.4795"	lng="26.9318"	mag="2.8" Depth="113.3" />
+	<earhquake	name="2026.12.26 06:41:23"	lokasyon="KOSK KOYU-MURADIYE (VAN)                          "	lat="38.9320"	lng="43.7078"	mag="1.6" Depth="8.2" />
+	<earhquake	name="2026.12.26 07:40:02"	lokasyon="TEFENNI (BURDUR)                                  "	lat="37.3077"	lng="29.8013"	mag="1.6" Depth="11.1" />
 </eqlist>
