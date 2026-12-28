@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="ISO-8859-1" ?>
 <eqlist>
-	<earhquake	name="2026.12.27 14:48:05"	lokasyon="SOYSALLI-EKINOZU (KAHRAMANMARAS)                  "	lat="38.0833"	lng="37.0847"	mag="2.0" Depth="14.0" />
-	<earhquake	name="2026.12.27 14:55:13"	lokasyon="CEVIRME-AKCADAG (MALATYA)                         "	lat="38.2417"	lng="37.7587"	mag="2.0" Depth="12.7" />
 	<earhquake	name="2026.12.27 15:16:17"	lokasyon="KARAMOLLAUSAGI-SEREFLIKOCHISAR (ANKARA)           "	lat="38.8708"	lng="33.5488"	mag="2.0" Depth="5.4" />
 	<earhquake	name="2026.12.27 15:21:07"	lokasyon="TASLIKOY-OLUR (ERZURUM)                           "	lat="40.7660"	lng="41.9362"	mag="1.6" Depth="7.3" />
 	<earhquake	name="2026.12.27 15:51:59"	lokasyon="ACIKYOL-MURADIYE (VAN)                            "	lat="38.9837"	lng="43.6887"	mag="2.5" Depth="5.0" />
@@ -99,4 +97,6 @@
 	<earhquake	name="2026.12.28 12:02:02"	lokasyon="FINDIKKOY-DOGANSEHIR (MALATYA)                    "	lat="38.1295"	lng="37.7915"	mag="1.1" Depth="16.4" />
 	<earhquake	name="2026.12.28 12:05:15"	lokasyon="EGE DENIZI                                        "	lat="35.6208"	lng="26.5497"	mag="1.9" Depth="6.1" />
 	<earhquake	name="2026.12.28 13:09:37"	lokasyon="KARAKOCA-SIMAV (KUTAHYA)                          "	lat="39.2732"	lng="28.9668"	mag="0.9" Depth="8.9" />
+	<earhquake	name="2026.12.28 13:19:43"	lokasyon="HAMIDIYE-CEYHAN (ADANA)                           "	lat="36.9945"	lng="36.0228"	mag="2.2" Depth="12.2" />
+	<earhquake	name="2026.12.28 13:27:13"	lokasyon="GIRIT ADASI (AKDENIZ)                             "	lat="35.4790"	lng="26.5953"	mag="4.7" Depth="5.5" />
 </eqlist>
